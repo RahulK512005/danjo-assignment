@@ -1,9 +1,5 @@
 # AccuKnox-Django-Assignment
 
-**Candidate:** Rahul K
-
-This project contains all four solutions for the AccuKnox Django Trainee technical assessment in one Django 5.2 project.
-
 ## Technologies
 
 - Python 3.11+
