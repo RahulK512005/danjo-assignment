@@ -238,11 +238,3 @@ Final verification produced `No changes detected` and `System check identified n
 | Signal transaction | A receiver can participate in the caller's explicit transaction |
 | Django autocommit | Not every operation is automatically in one global transaction |
 | Rectangle | Repeated iteration yields length then width dictionaries |
-
-## References
-
-- [Django Signals](https://docs.djangoproject.com/en/5.2/topics/signals/)
-- [Django Database Transactions](https://docs.djangoproject.com/en/5.2/topics/db/transactions/)
-- [Django Management Commands](https://docs.djangoproject.com/en/5.2/howto/custom-management-commands/)
-- [Python Iterator Protocol](https://docs.python.org/3/library/stdtypes.html#iterator-types)
-- [Python Generators](https://docs.python.org/3/howto/functional.html#generators)
